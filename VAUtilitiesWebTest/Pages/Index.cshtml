@@ -1,0 +1,37 @@
+﻿@page
+@model IndexModel
+
+<h2>VAUtilities – Key Vault Crypto Test</h2>
+
+<form method="post">
+    <div>
+        <label>Plain Text</label><br />
+        <input asp-for="PlainText" style="width:400px" />
+    </div>
+
+    <br />
+
+    <button type="submit">Encrypt &amp; Decrypt</button>
+
+    <br /><br />
+
+    @if (Model.EncryptedText != null)
+    {
+        <div>
+            <label>Encrypted (Base64)</label><br />
+            <textarea style="width:600px;height:120px">@Model.EncryptedText</textarea>
+        </div>
+
+        <br />
+
+        <div>
+            <label>Decrypted Text</label><br />
+            <input value="@Model.DecryptedText" style="width:400px" readonly />
+        </div>
+    }
+
+    @if (Model.ErrorMessage != null)
+    {
+        <p style="color:red">@Model.ErrorMessage</p>
+    }
+</form>

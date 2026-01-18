@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieswebtest\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|solutionrelative:vautilitieswebtest\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\keyvaultauthfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\keyvaultauthfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\hybriddecryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\hybriddecryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\keyvaultsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\keyvaultsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\keypolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\keypolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\embeddedpemloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\embeddedpemloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\hybridencryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\hybridencryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\certificateloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\certificateloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\cryptoenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\cryptoenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieskeyvault\\pempublickeyloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2068B356-B4DF-4C63-A6BF-053F2051264E}|VAUtilitiesKeyVault\\VAUtilitiesKeyVault.csproj|solutionrelative:vautilitieskeyvault\\pempublickeyloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieswebtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|solutionrelative:vautilitieswebtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieswebtest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|solutionrelative:vautilitieswebtest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vautilitieswebtest\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACF6B40E-FA97-481B-B6CB-37F9317E11C7}|VAUtilitiesWebTest\\VAUtilitiesWebTest.csproj|solutionrelative:vautilitieswebtest\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87984FED-B265-452C-9E38-89003299E287}|VAKeyVault.WinForms.Test\\VAKeyVault.WinForms.Test.csproj|c:\\users\\vyshak\\source\\repos\\vautilitieskeyvault\\vakeyvault.winforms.test\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87984FED-B265-452C-9E38-89003299E287}|VAKeyVault.WinForms.Test\\VAKeyVault.WinForms.Test.csproj|solutionrelative:vakeyvault.winforms.test\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KeyPolicy.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\KeyPolicy.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\KeyPolicy.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\KeyPolicy.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\KeyPolicy.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAtwBcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:47:18.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmbeddedPemLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\EmbeddedPemLoader.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\EmbeddedPemLoader.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\EmbeddedPemLoader.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\EmbeddedPemLoader.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:26:44.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PemPublicKeyLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\PemPublicKeyLoader.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\PemPublicKeyLoader.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\PemPublicKeyLoader.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\PemPublicKeyLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:26:22.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KeyVaultSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\KeyVaultSettings.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\KeyVaultSettings.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\KeyVaultSettings.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\KeyVaultSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:08:00.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HybridDecryptor.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\HybridDecryptor.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\HybridDecryptor.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\HybridDecryptor.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\HybridDecryptor.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAnwCoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:07:42.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KeyVaultAuthFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\KeyVaultAuthFactory.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\KeyVaultAuthFactory.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\KeyVaultAuthFactory.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\KeyVaultAuthFactory.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:07:42.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesWebTest\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "VAUtilitiesWebTest\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwCkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T16:52:13.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CryptoEnvelope.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\CryptoEnvelope.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\CryptoEnvelope.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\CryptoEnvelope.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\CryptoEnvelope.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:27:01.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HybridEncryptor.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\HybridEncryptor.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\HybridEncryptor.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\HybridEncryptor.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\HybridEncryptor.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAMwA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:07:42.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CertificateLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\CertificateLoader.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesKeyVault\\CertificateLoader.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesKeyVault\\CertificateLoader.cs",
+              "RelativeToolTip": "VAUtilitiesKeyVault\\CertificateLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T05:27:18.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\Program.cs",
+              "RelativeDocumentMoniker": "VAUtilitiesWebTest\\Program.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\Program.cs",
+              "RelativeToolTip": "VAUtilitiesWebTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T17:20:47.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAKeyVault.WinForms.Test\\Form1.cs",
+              "RelativeDocumentMoniker": "VAKeyVault.WinForms.Test\\Form1.cs",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAKeyVault.WinForms.Test\\Form1.cs",
+              "RelativeToolTip": "VAKeyVault.WinForms.Test\\Form1.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAtwDMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T09:54:42.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "VAUtilitiesWebTest\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\Pages\\Index.cshtml",
+              "RelativeToolTip": "VAUtilitiesWebTest\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T16:51:43.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\appsettings.json",
+              "RelativeDocumentMoniker": "VAUtilitiesWebTest\\appsettings.json",
+              "ToolTip": "C:\\Users\\Vyshak\\source\\repos\\VAUtilitiesKeyVault\\VAUtilitiesWebTest\\appsettings.json",
+              "RelativeToolTip": "VAUtilitiesWebTest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T16:53:41.603Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

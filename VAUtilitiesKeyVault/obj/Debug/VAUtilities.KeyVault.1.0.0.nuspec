@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>VAUtilities.KeyVault</id>
+    <version>1.0.0</version>
+    <authors>VA</authors>
+    <description>Hybrid encryption using Azure Key Vault with Managed Identity and certificate fallback</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="Azure.Identity" version="1.17.1" exclude="Build,Analyzers" />
+        <dependency id="Azure.Security.KeyVault.Keys" version="4.8.0" exclude="Build,Analyzers" />
+        <dependency id="BouncyCastle.Cryptography" version="2.6.2" exclude="Build,Analyzers" />
+        <dependency id="System.Configuration.ConfigurationManager" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="Azure.Identity" version="1.17.1" exclude="Build,Analyzers" />
+        <dependency id="Azure.Security.KeyVault.Keys" version="4.8.0" exclude="Build,Analyzers" />
+        <dependency id="BouncyCastle.Cryptography" version="2.6.2" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\bin\Debug\net48\VAUtilitiesKeyVault.dll" target="lib\net48\VAUtilitiesKeyVault.dll" />
+    <file src="C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\bin\Debug\net8.0\VAUtilitiesKeyVault.dll" target="lib\net8.0\VAUtilitiesKeyVault.dll" />
+  </files>
+</package>

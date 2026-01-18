@@ -1,0 +1,13 @@
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\bin\Debug\net8.0\VAUtilitiesKeyVault.dll.config
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\bin\Debug\net8.0\VAUtilitiesKeyVault.deps.json
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\bin\Debug\net8.0\VAUtilitiesKeyVault.dll
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\bin\Debug\net8.0\VAUtilitiesKeyVault.pdb
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\VAUtilitiesKeyVault.csproj.AssemblyReference.cache
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\VAUtilitiesKeyVault.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\VAUtilitiesKeyVault.AssemblyInfoInputs.cache
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\VAUtilitiesKeyVault.AssemblyInfo.cs
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\VAUtilitiesKeyVault.csproj.CoreCompileInputs.cache
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\VAUtilitiesKeyVault.dll
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\refint\VAUtilitiesKeyVault.dll
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\VAUtilitiesKeyVault.pdb
+C:\Users\Vyshak\source\repos\VAUtilitiesKeyVault\VAUtilitiesKeyVault\obj\Debug\net8.0\ref\VAUtilitiesKeyVault.dll
